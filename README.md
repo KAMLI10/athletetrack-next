@@ -46,3 +46,9 @@ npm test
 - The administrator page is a demonstration only: club verification and moderation are not built.
 - There is no reset for a forgotten password.
 - Repeated login and form submissions are not limited.
+
+## What I learned at GOMYCODE
+
+The bootcamp took me from HTML and CSS to full-stack development with React, Next.js, Node.js and MongoDB. I used these skills to build AthleteTrack alone, from the design to the database.
+
+I feel ready for the next step: an internship or a first project as a full-stack developer. I want to keep improving in testing and security.
