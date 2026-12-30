@@ -1,0 +1,31 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root{--bg:244 246 250;--card:255 255 255;--ink:14 22 40;--mute:85 96 118;--line:218 224 235;--accent:29 90 214;--on:255 255 255}
+.dark{--bg:8 11 20;--card:16 22 36;--ink:236 241 250;--mute:148 160 185;--line:36 46 68;--accent:96 156 255;--on:5 12 28}
+html{scroll-behavior:smooth}
+body{@apply bg-bg text-ink font-sans antialiased;transition:background-color .3s,color .3s}
+h1,h2,h3{@apply font-display font-semibold tracking-tight leading-tight}
+:focus-visible{outline:2px solid rgb(var(--accent));outline-offset:2px}
+.rise{animation:rise .7s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.drift{display:block;animation:drift 6s ease-in-out infinite}
+@keyframes drift{50%{transform:translateX(8px)}}
+.leaflet-container{z-index:0;font:inherit}
+.dark .leaflet-tile{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9)}
+.dark .leaflet-bar a,.dark .leaflet-popup-content-wrapper,.dark .leaflet-popup-tip{background:rgb(var(--card));color:rgb(var(--ink))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* Role themes: coach = red, athlete = beige, club manager = orange. Black in dark mode. */
+.coach,.account:has(.as-coach),.chat:has(.as-coach){--accent:200 28 45;--on:255 255 255}
+.athlete,.account:has(.as-athlete),.chat:has(.as-athlete){--accent:128 100 62;--on:255 255 255}
+.club,.account:has(.as-club),.chat:has(.as-club){--accent:180 75 0;--on:255 255 255}
+.dark .coach,.dark .athlete,.dark .club,.dark .account:has(.as-coach),.chat:has(.as-coach),.dark .account:has(.as-athlete),.chat:has(.as-athlete),.dark .account:has(.as-club),.chat:has(.as-club){--bg:0 0 0;--card:17 17 18;--line:44 44 48;--ink:245 245 245;--mute:163 163 170}
+.dark .coach,.account:has(.as-coach),.chat:has(.as-coach){--accent:239 68 68;--on:20 0 0}
+.dark .athlete,.account:has(.as-athlete),.chat:has(.as-athlete){--accent:222 198 156;--on:30 22 10}
+.dark .club,.account:has(.as-club),.chat:has(.as-club){--accent:251 140 40;--on:28 12 0}
+
+/* Faded photo slideshow behind the blue pages */
+.photo{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:fade 18s infinite}
+.photo:first-child{opacity:1}
+@keyframes fade{0%,28%{opacity:1}36%,92%{opacity:0}100%{opacity:1}}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
