@@ -47,6 +47,15 @@ npm test
 - There is no reset for a forgotten password.
 - Repeated login and form submissions are not limited.
 
+## Deployment
+
+**Live website:** https://athletetrack-next.vercel.app
+
+- The Next.js application (pages and API) is hosted on Vercel. My instructor allowed another host instead of Microsoft Azure.
+- The data is stored in MongoDB, with Mongoose.
+- The database address and the JWT secret are environment variables. They are never in the code.
+- To check that the database is connected: https://athletetrack-next.vercel.app/api/health
+
 ## What I learned at GOMYCODE
 
 The bootcamp took me from HTML and CSS to full-stack development with React, Next.js, Node.js and MongoDB. I used these skills to build AthleteTrack alone, from the design to the database.
